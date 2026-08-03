@@ -95,4 +95,4 @@ cd ~/.codex/skills/fast-pdf-to-markdown && uv run --with pdf-inspector==0.2.6 py
 
 ## 라이선스
 
-[라이선스 — 아직 지정되지 않음]
+[MIT License](LICENSE)로 배포됩니다.

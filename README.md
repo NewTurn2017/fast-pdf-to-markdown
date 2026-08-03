@@ -95,4 +95,4 @@ The suite covers page anchors, malformed input, cache reuse, corrupted-cache reb
 
 ## License
 
-[License — not yet specified]
+Released under the [MIT License](LICENSE).
